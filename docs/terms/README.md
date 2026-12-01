@@ -6,14 +6,14 @@ Documentos legales versionados, servidos por **GitHub Pages** desde este folder.
 
 ```
 docs/terms/
-  v1/
+  v1/  v2/  v3/  v4/  v5/   ← una carpeta por versión, cada una con el mismo set de idiomas
     es.md  en.md  pt.md  it.md  fr.md  de.md
-  v2/   ← futuro: nueva versión, mismo set de idiomas
 ```
 
 ## Convención de versionado
 
 - Versión vigente: definida por la env var `TERMS_VERSION` del backend (webapp-api del stack privado).
+- Versión publicada más reciente: **v5** (2026-12-01): cláusulas de edad mínima y menores, y los proveedores de inteligencia artificial nombrados.
 - Cuando se bumpea (v1 → v2), se crea `v2/` con los 6 documentos y se actualiza la env var. A partir de ese momento, todos los usuarios con `terms_version != v2` reciben el T&C nuevo al próximo interactuar (gate automático).
 - **Los folders viejos NO se borran** — quedan accesibles por path inmutable, permitiendo al usuario consultar exactamente la versión que aceptó.
 
