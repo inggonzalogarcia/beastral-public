@@ -63,7 +63,7 @@ Ausdrücklich untersagt ist:
 - **Zu Ihrem Namen:** Das System ist so konzipiert, dass es ihn vor dem Versand einer Anfrage durch eine neutrale Referenz ersetzt. Dennoch **wird der von Ihnen geschriebene Text genau so übermittelt, wie Sie ihn schreiben**: Wenn Sie in Ihren Fragen Eigennamen oder andere personenbezogene Daten nennen, werden diese Teil des übermittelten Inhalts. Wir empfehlen, keine Namen, Gesundheitsdaten oder sonstigen Kennungen in den Text Ihrer Anfragen aufzunehmen. Dasselbe gilt für die Namen anderer Personen, deren Horoskope Sie abfragen (zum Beispiel bei einer Kompatibilitätsanalyse): Das System ist so konzipiert, dass es auch sie vor dem Versand durch eine neutrale Referenz ersetzt, mit demselben Vorbehalt: Wenn Sie diesen Namen im Text Ihrer Frage anders schreiben, kann er genau so übermittelt werden, wie Sie ihn geschrieben haben.
 - Wir **verkaufen** Ihre Daten **nicht** zu kommerziellen Zwecken an Dritte.
 - Wenn Sie sich entscheiden, mit anderen Nutzern innerhalb der Plattform zu interagieren, kann ein Teil der mit Ihrem Konto verknüpften Informationen für diese sichtbar werden. Es liegt in der Verantwortung des Nutzers zu bewerten, welche Informationen er teilt.
-- Sie können die Löschung Ihres Kontos und der zugehörigen Daten über die Support-Kanäle des Bots beantragen.
+- Sie können die Löschung Ihres Kontos und der zugehörigen Daten über die Support-Kanäle des Bots oder per E-Mail an **privacy@beastral.com** beantragen.
 
 ## 7. Haftungsbeschränkung
 
@@ -79,7 +79,7 @@ Wir können den Dienst oder die vorliegenden Bedingungen ändern. Wenn eine neue
 
 ## 9. Kontakt
 
-Für Anfragen, Support oder Anliegen zu diesen Bedingungen verwenden Sie bitte das Support-Menü im Bot.
+Für Anfragen, Support oder Anliegen zu diesen Bedingungen verwenden Sie bitte das Support-Menü im Bot. Bei Fragen zum Datenschutz und zu Ihren personenbezogenen Daten (Auskunft, Berichtigung, Löschung oder Widerspruch) können Sie auch an **privacy@beastral.com** schreiben.
 
 ---
 

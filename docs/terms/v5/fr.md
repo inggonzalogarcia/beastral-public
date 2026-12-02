@@ -63,7 +63,7 @@ Il est expressément interdit de :
 - **À propos de votre nom :** le système est conçu pour le remplacer par une référence neutre avant l'envoi de toute consultation. Néanmoins, **le texte que vous écrivez circule tel que vous l'écrivez** : si vous mentionnez des noms propres ou d'autres données personnelles dans vos questions, ces informations feront partie du contenu envoyé. Nous vous recommandons de ne pas inclure de noms, de données de santé ni d'autres identifiants dans le texte de vos consultations. Il en va de même pour les noms d'autres personnes dont vous consultez le thème (par exemple, dans une analyse de compatibilité) : le système est conçu pour les remplacer eux aussi par une référence neutre avant l'envoi, avec la même réserve : si vous écrivez ce nom autrement dans le texte de votre question, il peut circuler tel que vous l'avez écrit.
 - Nous **ne vendons pas** vos données à des tiers à des fins commerciales.
 - Si vous choisissez d'interagir avec d'autres utilisateurs au sein de la plateforme, une partie des informations associées à votre compte peut devenir visible pour eux. Il est de la responsabilité de l'utilisateur d'évaluer quelles informations partager.
-- Vous pouvez demander la suppression de votre compte et des données associées en nous contactant via les canaux de support du Bot.
+- Vous pouvez demander la suppression de votre compte et des données associées en nous contactant via les canaux de support du Bot ou en écrivant à **privacy@beastral.com**.
 
 ## 7. Limitation de responsabilité
 
@@ -79,7 +79,7 @@ Nous pouvons modifier le service ou les présentes conditions. Lorsqu'une nouvel
 
 ## 9. Contact
 
-Pour toute question, assistance ou demande relative aux présentes conditions, utilisez le menu de support à l'intérieur du Bot.
+Pour toute question, assistance ou demande relative aux présentes conditions, utilisez le menu de support à l'intérieur du Bot. Pour les questions de confidentialité et de données personnelles (accès, rectification, suppression ou opposition), vous pouvez aussi écrire à **privacy@beastral.com**.
 
 ---
 

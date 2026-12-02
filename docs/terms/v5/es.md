@@ -63,7 +63,7 @@ Queda expresamente prohibido:
 - **Sobre tu nombre:** el sistema está diseñado para sustituirlo por una referencia neutra antes de enviar cualquier consulta. Aun así, **el texto que escribís viaja tal como lo escribís**: si mencionás nombres propios u otros datos personales en tus preguntas, esa información será parte del contenido enviado. Te recomendamos no incluir nombres, datos de salud ni otros identificadores en el texto de tus consultas. Lo mismo vale para los nombres de otras personas cuyas cartas consultás (por ejemplo, en un análisis de compatibilidad): el sistema está diseñado para sustituirlos también por una referencia neutra antes del envío, con la misma salvedad: si escribís ese nombre de otra forma en el texto de tu pregunta, puede viajar tal como lo escribiste.
 - **No vendemos** tus datos a terceros con fines comerciales.
 - Si decidís interactuar con otros usuarios dentro de la plataforma, parte de la información asociada a tu cuenta puede quedar visible para ellos. Es responsabilidad del usuario evaluar qué información comparte.
-- Podés solicitar la eliminación de tu cuenta y de los datos asociados contactándonos por los canales de soporte del Bot.
+- Podés solicitar la eliminación de tu cuenta y de los datos asociados contactándonos por los canales de soporte del Bot o escribiendo a **privacy@beastral.com**.
 
 ## 7. Limitación de responsabilidad
 
@@ -79,7 +79,7 @@ Podemos modificar el servicio o los presentes términos. Cuando se publique una 
 
 ## 9. Contacto
 
-Para consultas, soporte o solicitudes relacionadas con estos términos, utilizá el menú de soporte dentro del Bot.
+Para consultas, soporte o solicitudes relacionadas con estos términos, utilizá el menú de soporte dentro del Bot. Para temas de privacidad y de tus datos personales (acceso, rectificación, eliminación u oposición), también podés escribir a **privacy@beastral.com**.
 
 ---
 

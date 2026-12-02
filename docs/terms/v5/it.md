@@ -63,7 +63,7 @@ I contenuti, marchi, design, algoritmi, letture generate e altri risorse disponi
 - **Riguardo al tuo nome:** il sistema è progettato per sostituirlo con un riferimento neutro prima di inviare qualsiasi consulto. Ciononostante, **il testo che scrivi viaggia esattamente come lo scrivi**: se menzioni nomi propri o altri dati personali nelle tue domande, tale informazione farà parte del contenuto inviato. Ti consigliamo di non includere nomi, dati sanitari o altri identificativi nel testo dei tuoi consulti. Lo stesso vale per i nomi di altre persone di cui consulti il tema (ad esempio, in un'analisi di compatibilità): il sistema è progettato per sostituire anche questi con un riferimento neutro prima dell'invio, con la stessa avvertenza: se scrivi quel nome in un altro modo nel testo della tua domanda, può viaggiare esattamente come lo hai scritto.
 - **Non vendiamo** i tuoi dati a terzi per finalità commerciali.
 - Se scegli di interagire con altri utenti all'interno della piattaforma, parte delle informazioni associate al tuo account può diventare visibile a loro. È responsabilità dell'utente valutare quali informazioni condividere.
-- Puoi richiedere la cancellazione del tuo account e dei dati associati contattandoci tramite i canali di supporto del Bot.
+- Puoi richiedere la cancellazione del tuo account e dei dati associati contattandoci tramite i canali di supporto del Bot o scrivendo a **privacy@beastral.com**.
 
 ## 7. Limitazione di responsabilità
 
@@ -79,7 +79,7 @@ Possiamo modificare il servizio o i presenti termini. Quando viene pubblicata un
 
 ## 9. Contatti
 
-Per richieste, assistenza o domande relative ai presenti termini, utilizza il menu di supporto all'interno del Bot.
+Per richieste, assistenza o domande relative ai presenti termini, utilizza il menu di supporto all'interno del Bot. Per questioni di privacy e dei tuoi dati personali (accesso, rettifica, cancellazione od opposizione), puoi anche scrivere a **privacy@beastral.com**.
 
 ---
 

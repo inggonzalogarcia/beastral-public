@@ -63,7 +63,7 @@ The following is expressly prohibited:
 - **About your name:** the system is designed to replace it with a neutral reference before sending any consultation. Even so, **the text you write travels exactly as you write it**: if you mention proper names or other personal data in your questions, that information will be part of the content sent. We recommend not including names, health data or other identifiers in the text of your consultations. The same applies to the names of other people whose charts you consult (for example, in a compatibility analysis): the system is designed to replace them with a neutral reference too before sending, with the same caveat: if you write that name differently in the text of your question, it may travel exactly as you wrote it.
 - We **do not sell** your data to third parties for commercial purposes.
 - If you choose to interact with other users within the platform, part of the information associated with your account may become visible to them. It is the user's responsibility to evaluate what information to share.
-- You may request the deletion of your account and associated data by contacting us through the Bot's support channels.
+- You may request the deletion of your account and associated data by contacting us through the Bot's support channels or by writing to **privacy@beastral.com**.
 
 ## 7. Limitation of liability
 
@@ -79,7 +79,7 @@ We may modify the service or these terms. When a new version with material chang
 
 ## 9. Contact
 
-For inquiries, support or requests related to these terms, please use the support menu inside the Bot.
+For inquiries, support or requests related to these terms, please use the support menu inside the Bot. For privacy and personal-data matters (access, rectification, deletion or objection), you can also write to **privacy@beastral.com**.
 
 ---
 
