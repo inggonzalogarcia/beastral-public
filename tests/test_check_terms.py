@@ -184,6 +184,16 @@ class CheckTerms(unittest.TestCase):
         self.assertIn("ROJO: docs/terms/v2/pt.md: esta vacio", out)
         self.assertIn("ROJO: docs/terms/v2/en.md: esta vacio", out)
 
+    def test_archivo_de_una_version_nueva_que_no_es_un_archivo_comun_es_rojo(self):
+        """El modo de un archivo NUEVO lo mira la regla de forma (la de inmutables solo ve lo publicado)."""
+        self.agregar_v2()
+        self.repo.git("add", "-A")
+        self.repo.git("update-index", "--chmod=+x", "docs/terms/v2/es.md")
+        self.repo.git("commit", "-q", "-m", "v2")
+        rc, out = self.medir()
+        self.assertEqual(rc, 1)
+        self.assertIn("ROJO: docs/terms/v2/es.md: modo 100755", out)
+
     def test_carpeta_que_no_es_una_version_es_rojo(self):
         self.repo.escribir("docs/terms/v2-borrador/es.md", "# borrador\n")
         self.repo.commit()
