@@ -18,6 +18,9 @@ El bot y la web linkean ahí cuando piden aceptar los T&C (`TERMS_DOCS_BASE_URL`
 - **Una versión nueva trae los 6 idiomas** (`es`, `en`, `pt`, `de`, `fr`, `it`), ni uno más ni uno menos,
   en UTF-8 y sin archivos vacíos, y se agrega a la sección `## Versiones publicadas` del índice
   `docs/terms/README.md` (el texto `vN/`).
+- **Un texto legal nuevo lo mergea el owner a mano.** Un PR que agrega archivos bajo `docs/terms/v*/` o que
+  cambia el índice `docs/terms/README.md` nunca lo mergea la rutina (el merge guard de n8n-service lo niega con
+  la marca de laptop): el merge del owner es la aprobación del texto. Un agente tampoco pone labels de aprobación.
 - **Mergear a `main` publica.** Pages (modo *Deploy from a branch*) construye con el workflow
   `pages-build-deployment` de GitHub Actions: si Actions está caído, el merge queda en `main` pero la URL no se
   actualiza hasta que Actions vuelva.
@@ -34,7 +37,8 @@ Imprime `barra: N tests passed` y `terms: M archivos verificados ...`; sale dist
 fallido, cero tests o una base ilegible (exit 2 del checker). Solo stdlib de Python 3.11.
 
 La barra de la laptop (`run_target_bar.py`) corre **primero** el checker **de la base** (`HEAD^1` del merge-ref,
-con `git` por ruta absoluta) y después la barra del PR. Eso aguanta un PR que **reescribe su checker**: se lo juzga
-con el de `main`. **No** aguanta un PR que **ejecuta código hostil**: la barra del PR corre como el usuario y puede
-tocar el clon, la config de git o lo que quiera después (techo I-1, `jyotishastralchart#798`). Contra eso, la
+con `git` por ruta absoluta, sin `refs/replace` ni `.git/info/grafts`) y después la barra del PR. Eso aguanta un PR
+que **reescribe su checker**: se lo juzga con el de `main`. **No** aguanta un PR que **ejecuta código hostil**: la
+barra del PR corre como el usuario y puede tocar el clon, la config de git o lo que quiera, y eso alcanza a las
+corridas siguientes (techo I-1, `jyotishastralchart#798`). Contra eso, la
 laptop sólo mide PRs del owner y que no vengan de un fork, y un cambio fuera de `docs/terms/` lo integra el owner.
