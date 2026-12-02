@@ -22,9 +22,9 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 import check_terms  # noqa: E402
 
 
-def correr_tests() -> int:
-    """Corre `tests/` y devuelve cuantos pasaron; -1 si alguno fallo o si no corrio ninguno."""
-    tests = str(RAIZ / "tests")
+def correr_tests(directorio: Path = RAIZ / "tests") -> int:
+    """Corre los tests de `directorio` y devuelve cuantos pasaron; -1 si alguno fallo o si no corrio ninguno."""
+    tests = str(directorio)
     suite = unittest.defaultTestLoader.discover(tests, top_level_dir=tests)
     salida = io.StringIO()
     res = unittest.TextTestRunner(stream=salida, verbosity=1).run(suite)
@@ -39,9 +39,10 @@ def correr_tests() -> int:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="barra de beastral-public")
     ap.add_argument("--base", default="origin/main")
+    ap.add_argument("--git", default="git")
     args = ap.parse_args(argv)
     pasaron = correr_tests()
-    rc = check_terms.main(["--base", args.base, "--repo", str(RAIZ)])
+    rc = check_terms.main(["--base", args.base, "--repo", str(RAIZ), "--git", args.git])
     if pasaron <= 0:
         return 1
     return rc
