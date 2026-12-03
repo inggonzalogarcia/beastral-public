@@ -44,3 +44,4 @@ Una versión publicada **no cambia nunca**: la barra del repo (`python scripts/b
 - v2/ — [es](v2/es.md) · [en](v2/en.md) · [pt](v2/pt.md) · [it](v2/it.md) · [fr](v2/fr.md) · [de](v2/de.md)
 - v3/ — [es](v3/es.md) · [en](v3/en.md) · [pt](v3/pt.md) · [it](v3/it.md) · [fr](v3/fr.md) · [de](v3/de.md)
 - v4/ — [es](v4/es.md) · [en](v4/en.md) · [pt](v4/pt.md) · [it](v4/it.md) · [fr](v4/fr.md) · [de](v4/de.md)
+- v5/ — [es](v5/es.md) · [en](v5/en.md) · [pt](v5/pt.md) · [it](v5/it.md) · [fr](v5/fr.md) · [de](v5/de.md)
